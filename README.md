@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋 What's Up?</h1>
-<h3 align="center">I'm Muhammad Hussain, a passionate Software Engineer from Pakistan</h3>
+<h3 align="center">I'm Muhammad Hussain, a Software Engineer from Pakistan</h3>
 
 ###
 
